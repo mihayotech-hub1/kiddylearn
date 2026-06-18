@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawing Area</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page active">
+        <header class="page-header">
+            <a href="index.html" class="nav-icon">⬅️</a>
+            <h2>DRAWING AREA</h2>
+            <span class="header-right-icon">✏️</span>
+        </header>
+        <div class="canvas-wrapper">
+            <canvas id="drawingCanvas"></canvas>
+        </div>
+        <div class="drawing-tools">
+            <button onclick="setTool('pen')" id="tool-pen" class="tool-btn active-tool">✏️<br>PEN</button>
+            <button onclick="setTool('eraser')" id="tool-eraser" class="tool-btn">🧽<br>ERASER</button>
+            <button onclick="clearCanvas()" class="tool-btn">🗑️<br>CLEAR</button>
+            <button onclick="saveCanvas()" class="tool-btn">💾<br>SAVE</button>
+        </div>
+        <footer>
+            <a href="index.html" class="home-footer-btn">🏠 HOME</a>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

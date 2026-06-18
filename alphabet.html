@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Alphabets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page active">
+        <header class="page-header">
+            <a href="index.html" class="nav-icon">⬅️</a>
+            <h2>Learn Alphabets</h2>
+            <div class="nav-icon invisible"></div>
+        </header>
+        <div class="alphabet-viewer">
+            <button class="arrow-btn" onclick="prevLetter()">⬅️</button>
+            <div class="display-box">
+                <span id="big-letter">A</span>
+                <p id="letter-word">A for Apple</p>
+                <div id="word-emoji" style="font-size: 5rem;">🍎</div>
+            </div>
+            <button class="arrow-btn" onclick="nextLetter()">➡️</button>
+        </div>
+        <div class="action-row">
+            <button class="control-btn speak-btn" onclick="speakCurrentLetter()">🔊 PLAY AUDIO</button>
+            <button class="control-btn next-btn" onclick="nextLetter()">NEXT ➡️</button>
+        </div>
+        <div class="letter-carousel" id="carousel-container"></div>
+        <footer>
+            <a href="index.html" class="home-footer-btn">🏠 HOME</a>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
